@@ -1,0 +1,35 @@
+RETAIL SALES PERFORMANCE ANALYSIS — EXECUTIVE SUMMARY
+=========================================================
+
+REPORTING PERIOD: January 1, 2023 - December 31, 2023
+RECORDS ANALYZED: 1,810 (after data cleaning, from 1,825 raw records)
+
+HEADLINE FIGURES
+-----------------
+Total Sales           : $1,774,525.37
+Total Profit           : $449,303.67
+Overall Profit Margin  : 25.32%
+Total Units Sold        : 18,211
+
+CATEGORY PERFORMANCE
+---------------------
+Top category by sales   : Books ($370,971.87)
+Top category by margin  : Sports (26.13%)
+
+REGIONAL PERFORMANCE
+---------------------
+Strongest region        : West ($469,407.52)
+Weakest region           : East ($391,774.03)
+
+SEASONALITY
+-----------
+Peak sales month         : July
+Lowest sales month       : February
+Day-of-week variation    : Minimal (<5% spread between best and weakest day)
+
+KEY TAKEAWAY
+------------
+Revenue and profit margin leadership diverge across categories, and East region
+materially underperforms its peers. Seasonal (monthly) demand variation is far more
+significant than weekly variation and should be the primary driver of inventory and
+staffing plans. See README.md and the full notebook for detailed recommendations.

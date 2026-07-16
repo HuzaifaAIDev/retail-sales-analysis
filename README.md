@@ -354,7 +354,7 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 ## 👤 Author
 
-**[HAFIZ MUHAMMADH HUZAIFA]**
+**HAFIZ MUHAMMADH HUZAIFA**
 Aspiring Data Scientist / Data Analyst
 
 - 🔗 GitHub: [github.com/HuzaifaAIDev](https://github.com/HuzaifaAIDev)
